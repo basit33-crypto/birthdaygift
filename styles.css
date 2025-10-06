@@ -1,0 +1,67 @@
+body {
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    color: aliceblue;
+    background-image: url("./images/bg.jpg");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#bb-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 5px solid rgb(0, 0, 0);
+}
+
+h1 {
+    text-shadow: 2px 2px 1px black;
+}
+
+h2,
+h3 {
+    background: white;
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 1px rgb(255, 255, 255);
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 10px 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gif-title,
+.gif-hint {
+    background: none;
+    font-weight: bolder;
+    color: aliceblue;
+    text-shadow: 2px 2px 1px rgb(0, 0, 0);
+}
+
+.gif-img {
+    width: 400px;
+    height: 400px;
+    background-image: url("./images/gift.jpg");
+    background-size: auto;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+#surprise:hover {
+    background-image: url("./images/surprise.gif");
+    background-size: cover;
+}
+
+#gift:hover {
+    background-image: url("./images/prize.gif");
+    background-size: cover;
+}
+.footer{
+    margin: 100px;
+    height: 200px;
+}
